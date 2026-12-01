@@ -1,6 +1,6 @@
 # RickandCommit
 
-Gruppo del progetto didattico di **Ingegneria del Software (SWE)**, Università degli Studi di Padova, a.a. 2026/2027. Questa organizzazione raccoglie i repository del gruppo: documentazione, verbali e codice del progetto.
+Gruppo del progetto didattico di **Ingegneria del Software (SWE)**, Università di Padova, a.a. 2026/2027. Questa organizzazione raccoglie i repository del gruppo: documentazione, verbali e codice del progetto.
 
 ## Progetto
 
